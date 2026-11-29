@@ -1,0 +1,17 @@
+{
+    "id": "fastest_ships_use_less_fuel",
+    "name": "C-Fastest ships use less fuel",
+    "version": "0.1.0",
+    "description": "Reduces fuel consumption of ships above your slowest ship.",
+    "author": "Chrises",
+    "gameVersion": "0.98.5a-RC9",
+    "modPlugin": "data.plugins.FastestShipsFuelPlugin",
+    "jars": ["jars/C-FastestShipsUseLessFuel.jar"],
+    "dependencies": [
+        {
+            "id": "lw_lazylib",
+            "name": "LazyLib"
+        }
+    ]
+}
+

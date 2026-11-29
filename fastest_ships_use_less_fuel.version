@@ -1,0 +1,11 @@
+{
+    "masterVersionFile": "https://raw.githubusercontent.com/Chris3s/c-fastest-ships-use-less-fuel/main/fastest_ships_use_less_fuel.version",
+    "modName": "C-Fastest ships use less fuel",
+    "modThreadId": 0,
+    "modVersion": {
+        "major": 0,
+        "minor": 1,
+        "patch": 0
+    },
+    "directDownloadURL": "https://github.com/Chris3s/c-fastest-ships-use-less-fuel/releases/download/v0.1.0/C-Fastest-Ships-Use-Less-Fuel-0.1.0.zip"
+}
